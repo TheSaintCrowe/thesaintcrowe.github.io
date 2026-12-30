@@ -145,14 +145,11 @@ figcaption{display:flex;align-items:center;gap:.7rem;margin-bottom:.7rem;font-we
 
 .compare,.before{padding:clamp(3.5rem,8vw,7rem) 0}
 .compare h2,.before h2{font-size:clamp(2.2rem,5vw,3.75rem);letter-spacing:-.03em}
-.compare .lead{max-width:60ch;color:var(--soft)}
-.table{overflow-x:auto;margin-top:3rem}
-table{border-collapse:collapse;width:100%;min-width:560px;table-layout:fixed}
-caption{text-align:left;font:700 1.5rem var(--head);padding-bottom:.75rem}
-th,td{text-align:left;vertical-align:top;padding:.8rem 1rem;border-bottom:1px solid var(--line);color:var(--soft)}
-thead th{color:var(--text)}thead>tr>*{border-bottom-color:#7a80a0}
-tbody th{font-weight:400;padding-left:0;color:var(--text)}
-tr>:nth-child(2){background:var(--lift);color:#fff;font-weight:700}
+table{border-collapse:collapse;width:100%;table-layout:fixed;margin-top:3rem}
+th,td{text-align:left;vertical-align:top;padding:1rem 1.25rem;border-bottom:1px solid var(--line);color:var(--soft)}
+thead th{padding-block:.9rem}thead th:first-child{font:700 1.6rem var(--head)}thead th:last-child{vertical-align:bottom;font-weight:400}
+tr>:first-child{width:52%;background:var(--lift);color:#fff;font-weight:700}
+.checked{margin-top:1.5rem;font-size:1rem;color:var(--soft)}
 .before{padding-top:0}
 .before dl{display:grid;grid-template-columns:1fr 1fr;gap:2rem clamp(2rem,6vw,5rem);margin-top:2.25rem}
 dt{font:700 1.4rem var(--head);margin-bottom:.3rem}dd{max-width:52ch;color:var(--soft)}
@@ -173,6 +170,7 @@ footer{background:var(--deep);padding:clamp(3rem,6vw,5rem) 0}
   .taskbar button{flex-direction:column;gap:3px;font-size:.85rem;padding:.35rem .5rem .5rem;flex:1;justify-content:center}
   .chat{font-size:.92rem;height:500px}.chat ul{padding:.7rem .25rem}.talk{padding:.8rem}
   .msg{grid-template-columns:32px minmax(0,1fr);gap:0 .6rem}.msg>img{width:32px;height:32px}
+  th,td{padding:.8rem .85rem}
   .type{margin:0 .6rem .6rem;padding-left:.75rem}.wb i{width:34px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.board,.icons a,.setting i,.setting i::after{transition:none}}
