@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Odd Crowe: Windows apps you can try in the browser</title>
+  <meta name="description" content="Odd Crowe makes SnapClip, RefDrop and Ghost Notes for Windows, and Crowe for Discord. Try working demos of each one before you download.">
+  <meta name="theme-color" content="#0e1020">
+  <link rel="icon" href="images/icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Familjen+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-pixelate" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM9 9h6v6H9zM4 14h6v6H4zM14 14h6v6h-6z"/></symbol><symbol id="i-blur" viewBox="0 0 24 24"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/></symbol><symbol id="i-blackout" viewBox="0 0 24 24"><path d="M3 8h18v8H3z"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M9 6h9v9"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/></symbol><symbol id="i-undo" viewBox="0 0 24 24"><path d="M8 5 4 9l4 4M4 9h10a5 5 0 0 1 0 10h-3"/></symbol><symbol id="i-save" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol><symbol id="i-through" viewBox="0 0 24 24"><path d="M5 4l6 15 2-6 6-2z"/></symbol><symbol id="i-grey" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18zM12 3a9 9 0 0 1 0 18"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12 20 4l-5 16-4-7z"/></symbol></svg>
+<a class="skip" href="#main">Skip to the apps</a>
+<header class="top wrap">
+  <a class="brand" href="#main"><img src="images/icon.svg" alt="" width="36" height="36">Odd Crowe</a>
+  <nav aria-label="Main">
+    <a href="#snapclip">SnapClip</a>
+    <a href="#refdrop">RefDrop</a>
+    <a href="#ghost-notes">Ghost Notes</a>
+    <a href="#crowe">Crowe</a>
+    <a href="#compare">Compare</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <h1><span class="snip" id="snip">Windows apps you can try before you download<i class="size" aria-hidden="true"></i></span></h1>
+    <p>Odd Crowe is an independent software studio. The demos on this page really work, so click, drag and draw on them. All three apps are free and never ask for an account.</p>
+    <div class="icons"><a href="#snapclip"><img src="images/snapclip.webp" alt="SnapClip" width="96" height="96"></a><a href="#refdrop"><img src="images/refdrop.webp" alt="RefDrop" width="96" height="96"></a><a href="#ghost-notes"><img src="images/ghost-notes.webp" alt="Ghost Notes" width="96" height="96"></a></div>
+  </section>
+
+  <section class="app snapclip" id="snapclip">
+    <div class="wrap">
+      <div class="intro">
+        <h2><img src="images/snapclip.webp" alt="" width="64" height="64">SnapClip</h2>
+        <p class="lead">Screenshots, screen recording and GIFs in one app that works without internet.</p>
+      </div>
+
+      <div class="demo" id="snap">
+        <div class="win">
+          <div class="bar"><img src="images/snapclip.webp" alt="" width="20" height="20">cabin-booking.png<span class="wb" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <div class="editor">
+            <div class="rail" role="group" aria-label="Drawing tools">
+              <button data-tool="pixelate" aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#i-pixelate"/></svg>Pixelate</button><button data-tool="blur" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-blur"/></svg>Blur</button><button data-tool="blackout" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-blackout"/></svg>Black out</button><button data-tool="arrow" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>Arrow</button><button data-tool="box" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-box"/></svg>Box</button>
+            </div>
+            <canvas width="1200" height="640" role="img" aria-label="A sample cabin booking page you can draw on. It shows an email address and a door code."></canvas>
+          </div>
+          <div class="foot"><span class="dim">1200 × 640</span><button data-do="undo"><svg class="i" aria-hidden="true"><use href="#i-undo"/></svg>Undo</button><button class="solid" data-do="save"><svg class="i" aria-hidden="true"><use href="#i-save"/></svg>Save picture</button></div>
+        </div>
+        <p class="try"><span id="snap-say" role="status">Drag across the door code to hide it.</span> <button class="plain" data-do="show">Do it for me</button></p>
+      </div>
+
+      <div class="points">
+        <div>
+          <h3>Hidden means gone</h3>
+          <p>Pixelate, blur and black out rewrite the pixels in the saved picture. There is no layer someone else can lift off later.</p>
+        </div>
+        <div>
+          <h3>GIFs that Discord accepts</h3>
+          <p>Record at 30 or 60 fps with PC sound and a mic, pick up to a minute, and SnapClip shrinks the GIF to fit under 10 MB.</p>
+        </div>
+        <div>
+          <h3>The whole page in one shot</h3>
+          <p>Start a scrolling capture and it stitches the screens together, up to 24,000 pixels tall.</p>
+        </div>
+      </div>
+      <p class="get"><a class="button" href="https://github.com/TheSaintCrowe/snapclip/releases/latest">Download SnapClip</a> <a href="https://github.com/TheSaintCrowe/snapclip">Read the code</a></p>
+    </div>
+  </section>
+
+  <section class="app refdrop" id="refdrop">
+    <div class="wrap split">
+      <div class="intro">
+        <h2><img src="images/refdrop.webp" alt="" width="64" height="64">RefDrop</h2>
+        <p class="lead">A board for reference pictures that floats over the program you work in.</p>
+        <h3>Reach straight through it</h3>
+        <p>Turn on click-through and the board goes see-through. Your mouse and pen land on the program underneath.</p>
+        <h3>Clips sit next to pictures</h3>
+        <p>MP4 and WebM videos play on the board beside your stills and GIFs.</p>
+        <h3>Client work costs nothing extra</h3>
+        <p>Use it at home or at a job. There is no separate license for paid work and no limit on boards.</p>
+        <p class="get"><a class="button" href="https://github.com/TheSaintCrowe/refdrop/releases/latest">Download RefDrop</a> <a href="https://github.com/TheSaintCrowe/refdrop">Read the code</a></p>
+      </div>
+      <div class="demo" id="ref">
+        <div class="win">
+        <div class="screen">
+          <img src="images/blender.webp" alt="A 3D cabin open in Blender" width="1600" height="1000" loading="lazy">
+          <div class="cabin" tabindex="0" role="slider" aria-label="Turn the cabin" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"></div>
+          <img class="board" src="images/board.webp" alt="A RefDrop board with cabin, lake and wood pictures" width="833" height="578" loading="lazy" draggable="false">
+        </div>
+        </div>
+        <div class="pill"><button data-do="through" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-through"/></svg>Click-through</button><button data-do="grey" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-grey"/></svg>Black and white</button></div>
+        <p class="try" id="ref-say" role="status">Drag the board around. Then turn on click-through and drag in the same spot.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="app ghost" id="ghost-notes">
+    <div class="wrap">
+      <div class="intro">
+        <h2><img src="images/ghost-notes.webp" alt="" width="64" height="64">Ghost Notes</h2>
+        <p class="lead">Each program and game keeps its own notes. They show up at launch and leave when it closes.</p>
+      </div>
+
+      <div class="demo" id="ghost">
+        <div class="pair">
+          <figure>
+            <figcaption>Your screen</figcaption>
+            <div class="win"><div class="pc" id="yours"></div>
+              <div class="taskbar" role="group" aria-label="Open a program"><button data-open="game" aria-pressed="true"><i class="game"></i>Pinewatch</button><button data-open="code" aria-pressed="false"><i class="code"></i>Code editor</button><button data-open="music" aria-pressed="false"><i class="music"></i>Music maker</button></div></div>
+          </figure>
+          <div class="side">
+            <figure>
+              <figcaption>What viewers see <span class="live">Live</span></figcaption>
+              <div class="win"><div class="pc" id="theirs" inert></div></div>
+            </figure>
+            <button class="setting" data-do="hide" role="switch" aria-checked="true"><span>Hide notes from screenshots and streams</span><i></i></button>
+          </div>
+        </div>
+        <p class="try" id="ghost-say" role="status">Pick another program in the taskbar and the note changes with it.</p>
+      </div>
+
+      <div class="points">
+        <div>
+          <h3>Private while you're live</h3>
+          <p>One setting keeps notes out of screenshots, recordings and streams. You still see them on your own monitor.</p>
+        </div>
+        <div>
+          <h3>It finds your games</h3>
+          <p>Ghost Notes looks through your installed games and Store apps, so you can write a note before you launch anything.</p>
+        </div>
+        <div>
+          <h3>Out of the way</h3>
+          <p>Fade a note, or let clicks pass through it so it never gets between you and the game.</p>
+        </div>
+      </div>
+      <p class="get"><a class="button" href="https://github.com/TheSaintCrowe/ghost-notes/releases/latest">Download Ghost Notes</a> <a href="https://github.com/TheSaintCrowe/ghost-notes">Read the code</a></p>
+    </div>
+  </section>
+
+  <section class="app crowe" id="crowe">
+    <div class="wrap split flip">
+      <div class="intro">
+        <h2>Crowe</h2>
+        <p class="lead">A Discord bot that builds the server for you, then guards it.</p>
+        <h3>Security on every server</h3>
+        <p>Auto-Mod, Anti-Nuke and Anti-Raid are included on every server, with no limits.</p>
+        <h3>It never asks for Administrator</h3>
+        <p>Crowe requests the 16 permissions it uses and lists each one.</p>
+        <h3>Setup you can take back</h3>
+        <p>One command makes the channels and connects them. Undo removes them again.</p>
+        <p class="get"><a class="button" href="https://crowe.bot">Visit crowe.bot</a></p>
+      </div>
+      <div class="demo" id="bot">
+        <div class="win">
+          <div class="bar"><img src="images/crowe.webp" alt="" width="20" height="20">Crowe<span class="wb" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <div class="chat">
+            <ul aria-label="Channels"></ul>
+            <div class="room">
+              <div class="talk" aria-live="polite"></div>
+              <div class="type"><span></span><button class="solid" data-do="deploy"><svg class="i" aria-hidden="true"><use href="#i-send"/></svg>Send</button></div>
+            </div>
+          </div>
+        </div>
+        <p class="try">Send the command and watch the channel list.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="compare wrap" id="compare">
+    <h2>How they compare</h2>
+    <p class="lead">Taken from each maker's own pages on December 30, 2026. "Not listed" means the pages linked here don't mention it, so it may still exist.</p>
+
+    <div class="table" tabindex="0" role="region" aria-labelledby="t1">
+      <table>
+        <caption id="t1">SnapClip for screenshots and recording</caption>
+        <thead><tr><td></td><th scope="col">SnapClip</th><th scope="col"><a href="https://www.techsmith.com/store/snagit">Snagit</a></th><th scope="col"><a href="https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b">Snipping Tool</a></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Price</th><td>Free</td><td>$39 a year</td><td>Comes with Windows</td></tr>
+          <tr><th scope="row">Sign-in</th><td>None</td><td>Required</td><td>Not listed</td></tr>
+          <tr><th scope="row">Scrolling capture</th><td>Yes</td><td><a href="https://www.techsmith.com/snagit/features/">Yes</a></td><td>Not listed</td></tr>
+          <tr><th scope="row">Longest GIF</th><td>60 seconds</td><td>No limit listed</td><td>30 seconds</td></tr>
+          <tr><th scope="row">Copy text from the screen</th><td>Yes</td><td>Yes</td><td>Yes, also as a table</td></tr>
+          <tr><th scope="row">Webcam recording</th><td>No</td><td><a href="https://www.techsmith.com/snagit/">Yes</a></td><td>Not listed</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table" tabindex="0" role="region" aria-labelledby="t2">
+      <table>
+        <caption id="t2">RefDrop for reference boards</caption>
+        <thead><tr><td></td><th scope="col">RefDrop</th><th scope="col"><a href="https://www.pureref.com/support.php">PureRef 2</a></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Paid work</th><td>Free</td><td>Needs a license for each person</td></tr>
+          <tr><th scope="row">Video clips on the board</th><td>MP4 and WebM</td><td>Not listed</td></tr>
+          <tr><th scope="row">Animated GIFs</th><td>Yes</td><td>Yes</td></tr>
+          <tr><th scope="row">Click-through</th><td>Yes</td><td><a href="https://www.pureref.com/handbook/features/">Yes</a></td></tr>
+          <tr><th scope="row">Picture types</th><td>The common web ones</td><td>More, including PSD and EXR</td></tr>
+          <tr><th scope="row">Save the board as one picture</th><td>No</td><td><a href="https://www.pureref.com/handbook/saveload/">Yes</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table" tabindex="0" role="region" aria-labelledby="t3">
+      <table>
+        <caption id="t3">Ghost Notes for notes on programs</caption>
+        <thead><tr><td></td><th scope="col">Ghost Notes</th><th scope="col"><a href="https://www.conceptworld.com/Notezilla">Notezilla</a></th><th scope="col"><a href="https://www.zhornsoftware.co.uk/stickies/">Stickies</a></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Price</th><td>Free</td><td><a href="https://www.conceptworld.com/Notezilla/BuyNow">$29.95 once, or yearly</a></td><td>Free</td></tr>
+          <tr><th scope="row">Stick a note to a program</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+          <tr><th scope="row">Hide notes from streams</th><td>Yes</td><td>Not listed</td><td>Not listed</td></tr>
+          <tr><th scope="row">Click through a note</th><td>Yes</td><td>Not listed</td><td>Not listed</td></tr>
+          <tr><th scope="row">Stick a note to a document or website</th><td>No</td><td>Yes</td><td>Yes</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="before wrap">
+    <h2>Before you install</h2>
+    <dl>
+      <div><dt>What you need</dt><dd>A Windows PC. There are no Mac or phone versions.</dd></div>
+      <div><dt>The Windows warning</dt><dd>New apps can trigger a blue "Windows protected your PC" box. Choose More info, then Run anyway. The code is on GitHub if you want to check it first.</dd></div>
+      <div><dt>Where your files go</dt><dd>They stay on your PC. SnapClip and Ghost Notes never go online. RefDrop does only when you add a picture by its web address.</dd></div>
+      <div><dt>What you may do</dt><dd>Use the apps anywhere, including at work, and pass the setup file on for free. Don't sell them or republish the code.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="mail"><a href="mailto:saint@crowe.bot">saint@crowe.bot</a></p>
+    <p>Questions, bugs and ideas are welcome. <a href="https://github.com/TheSaintCrowe">The code for all three apps is on GitHub.</a></p>
+    <p class="small">Snagit, Snipping Tool, PureRef, Notezilla, Stickies, Blender and Discord belong to their owners, who have no part in Odd Crowe. People and bookings in the demos are made up.</p>
+  </div>
+</footer>
+</body>
+</html>
